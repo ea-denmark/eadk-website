@@ -21,6 +21,8 @@ Den bedste måde at følge med i kommende arrangementer er vores [Facebook-grupp
 
 ## Hvem er vi?
 
+Har du et spørgsmål? Så er du altid velkommen til at kontakte os på EA Danmarks [Slack]({{< param slackInviteURL >}}). Her kan du møde både os fra Aalborg og folk fra resten af landet.
+
 <div class="team-grid team-grid--horizontal">
   <div class="team-member team-member--horizontal">
     <div class="team-member-photo">
@@ -41,5 +43,3 @@ Den bedste måde at følge med i kommende arrangementer er vores [Facebook-grupp
     </div>
   </div>
 </div>
-
-Har du et spørgsmål? Så er du altid velkommen til at kontakte os på EA Danmarks [Slack]({{< param slackInviteURL >}}). Her kan du møde både os fra Aalborg og folk fra resten af landet.

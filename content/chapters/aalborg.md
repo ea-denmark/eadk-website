@@ -20,6 +20,8 @@ The best way to stay on top of future events is our [Facebook group](https://www
 
 ## Who we are
 
+Got a question, or want to talk something through before showing up? Come say hi to us on [Slack]({{< param slackInviteURL >}}).
+
 <div class="team-grid team-grid--horizontal">
   <div class="team-member team-member--horizontal">
     <div class="team-member-photo">
@@ -40,5 +42,3 @@ The best way to stay on top of future events is our [Facebook group](https://www
     </div>
   </div>
 </div>
-
-Got a question, or want to talk something through before showing up? Come say hi to us on [Slack]({{< param slackInviteURL >}}).

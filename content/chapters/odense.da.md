@@ -1,6 +1,6 @@
 ---
 title: "EA SDU Odense"
-subtitle: "Effektiv altruisme på SDU i Odense"
+subtitle: "EA SDU Odense er den lokale gruppe for effektiv altruisme for studerende på SDU og folk i Odense og på Fyn."
 description: "Et EA-fællesskab baseret på SDU i Odense. Kom med til vores møder, workshops og co-working."
 icon: "ODE"
 weight: 3
@@ -20,6 +20,8 @@ Du kan lære meget mere om EA gennem vores arrangementer, så kom gerne forbi og
 - [Nyhedsbrev på mail](https://forms.gle/cLX3NCetrCoDtEht7)
 
 ## Hvem er vi?
+
+Er du bare nysgerrig eller har du spørgsmål, så skriv endelig til os. Vi er altid klar på en snak.
 
 <div class="team-grid team-grid--horizontal">
   <div class="team-member team-member--horizontal">
@@ -41,5 +43,3 @@ Du kan lære meget mere om EA gennem vores arrangementer, så kom gerne forbi og
     </div>
   </div>
 </div>
-
-Er du bare nysgerrig eller har du spørgsmål, så skriv endelig til os. Vi er altid klar på en snak.
