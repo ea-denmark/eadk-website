@@ -1,7 +1,7 @@
 {{ define "main" }}
 
 {{/* Look pages up by content path so links follow each language's own slug */}}
-{{ $guidance := .Site.GetPage "/guidance" }}
+{{ $introProgramme := .Site.GetPage "/intro-programme" }}
 {{ $events := .Site.GetPage "/events" }}
 {{ $introduction := .Site.GetPage "/introduction" }}
 
@@ -12,7 +12,7 @@
     <h1>{{ .Site.Title }}</h1>
     <p class="hero-tagline">{{ .Site.Params.tagline }}</p>
     <div class="hero-ctas">
-      <a href="{{ $guidance.RelPermalink }}" class="btn btn--primary btn--lg">{{ i18n "getCareerGuidance" }}</a>
+      <a href="{{ $introProgramme.RelPermalink }}" class="btn btn--primary btn--lg">{{ i18n "joinIntroProgramme" }}</a>
       <a href="{{ $events.RelPermalink }}" class="btn btn--outline btn--lg">{{ i18n "attendEvent" }}</a>
     </div>
   </div>
@@ -25,7 +25,18 @@
     <h2 class="section-title">{{ i18n "getInvolved" }}</h2>
     <p class="section-intro">{{ i18n "getInvolvedIntro" }}</p>
 
-    <div class="pathway-grid">
+    <div class="pathway-grid pathway-grid--five">
+      <a href="{{ $introProgramme.RelPermalink }}" class="pathway-card">
+        <div class="pathway-icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="48" height="48">
+            <path d="M6 12c6-2 12-2 18 2v26c-6-4-12-4-18-2z"/>
+            <path d="M42 12c-6-2-12-2-18 2v26c6-4 12-4 18-2z"/>
+          </svg>
+        </div>
+        <h3>{{ i18n "joinIntroProgramme" }}</h3>
+        <p>{{ i18n "introCardDesc" }}</p>
+      </a>
+
       <a href="{{ $events.RelPermalink }}" class="pathway-card">
         <div class="pathway-icon">
           <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" width="48" height="48">
@@ -51,17 +62,16 @@
         <p>{{ i18n "joinSlackDesc" }}</p>
       </a>
 
-      <a href="{{ $guidance.RelPermalink }}" class="pathway-card">
+      <a href="https://80000hours.org/speak-with-us/" class="pathway-card pathway-card--external" target="_blank" rel="noopener">
         <div class="pathway-icon">
-          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" width="48" height="48">
-            <rect x="8" y="14" width="32" height="24" rx="3"/>
-            <path d="M16 14V10a8 8 0 0 1 16 0v4"/>
-            <circle cx="24" cy="26" r="3" fill="currentColor" stroke="none"/>
-            <path d="M24 29v4"/>
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="48" height="48">
+            <circle cx="24" cy="24" r="17"/>
+            <path d="M30 18l-4 8-8 4 4-8z"/>
           </svg>
         </div>
         <h3>{{ i18n "getCareerAdvice" }}</h3>
         <p>{{ i18n "getCareerAdviceDesc" }}</p>
+        <span class="pathway-external">{{ i18n "externalSite" }}: 80000hours.org <span aria-hidden="true">↗</span><span class="visually-hidden"> ({{ i18n "opensInNewTab" }})</span></span>
       </a>
 
       <a href="{{ .Site.Params.donateURL }}" class="pathway-card" target="_blank" rel="noopener">

@@ -855,8 +855,8 @@ body:is(.theme-norge, .theme-roed) .content a.promo__cta:hover {
   color: var(--ink);
 }
 
-/* Nav switches to the burger at 900px, matching the base stylesheet. */
-@media (max-width: 940px) {
+/* Nav switches to the burger at 1200px, matching the base stylesheet. */
+@media (max-width: 1200px) {
   body:is(.theme-norge, .theme-roed) .main-nav { background: var(--paper); border-bottom-color: var(--hair); box-shadow: none; }
   body:is(.theme-norge, .theme-roed) .nav-dropdown-menu { background: var(--paper-2); }
 }

@@ -28,8 +28,8 @@ other = "Learn More"
 [moreInfo]
 other = "More Information"
 
-[getCareerGuidance]
-other = "Get Career Guidance"
+[joinIntroProgramme]
+other = "Join the Positive Impact Programme"
 
 [attendEvent]
 other = "Attend an Event"
@@ -55,17 +55,50 @@ other = "Join the Slack"
 [joinSlackDesc]
 other = "Chat with the Danish EA community, ask questions, and stay in the loop."
 
+[introCardDesc]
+other = "Six weeks, one evening a week, with a small group. Free."
+
 [getCareerAdvice]
-other = "Get Career Guidance"
+other = "Get career advice"
 
 [getCareerAdviceDesc]
-other = "Book a free one-on-one chat about how to have more impact with your career."
+other = "Free one-on-one advice from 80,000 Hours, the leading career organisation in effective altruism."
+
+[externalSite]
+other = "External site"
+
+[opensInNewTab]
+other = "opens in a new tab"
 
 [startDonating]
 other = "Start Donating Effectively"
 
 [startDonatingDesc]
 other = "Give where it matters most through our partner, Giv Effektivt."
+
+[dateLayout]
+other = "Monday 2 January 2006"
+
+[introInPersonTitle]
+other = "In person in Copenhagen or Aarhus"
+
+[introInPersonFormat]
+other = "One evening a week for 6 weeks, in groups of up to 8 people."
+
+[introNextStart]
+other = "Next round starts {{ .Date }}."
+
+[introSignupBy]
+other = "Sign up by {{ .Date }}."
+
+[introSignupInPerson]
+other = "Sign up for the next round"
+
+[introNotScheduled]
+other = "The next round isn't scheduled yet."
+
+[introNotifyMe]
+other = "Notify me when sign-up opens"
 
 [whatIsEA]
 other = "What is effective altruism?"
@@ -101,7 +134,7 @@ other = "Effective altruism is a research field and community dedicated to findi
 other = "How can I get involved?"
 
 [faqGetInvolvedAnswer]
-other = "There are many ways to get started! You could attend one of our events, join an introductory reading group, book a free career chat, or start by visiting <a href=\"https://giveffektivt.dk\">Giv Effektivt</a> to learn about high-impact giving. We welcome people at every stage of their EA journey."
+other = "There are many ways to get started! You could come to one of our socials, join our <a href=\"/intro-programme/\">Positive Impact Programme</a>, or start by visiting <a href=\"https://giveffektivt.dk\">Giv Effektivt</a> to learn about high-impact giving. If you want help with your career, <a href=\"https://80000hours.org/speak-with-us/\">80,000 Hours</a> offers free one-on-one advice. We welcome people at every stage of their EA journey."
 
 [faqDonate]
 other = "Where should I donate?"
@@ -113,7 +146,7 @@ other = "We recommend donating through <a href=\"https://giveffektivt.dk\">Giv E
 other = "Is EA just about donating money?"
 
 [faqOnlyMoneyAnswer]
-other = "Not at all! While effective giving is one important part, EA also encompasses career choice, volunteering, research, and community building. Many people find that choosing the right career is one of the highest-impact decisions they can make. Our career guidance service can help you think through your options."
+other = "Not at all! While effective giving is one important part, EA also encompasses career choice, volunteering, research, and community building. Many people find that choosing the right career is one of the highest-impact decisions they can make. Our <a href=\"/intro-programme/\">Positive Impact Programme</a> is a good place to start thinking it through, and <a href=\"https://80000hours.org/speak-with-us/\">80,000 Hours</a> offers free one-on-one career advice."
 
 [mediaCoverage]
 other = "Media Coverage"

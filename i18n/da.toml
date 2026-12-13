@@ -28,8 +28,11 @@ other = "Læs Mere"
 [moreInfo]
 other = "Mere Information"
 
-[getCareerGuidance]
-other = "Få Karrierevejledning"
+# TODO(review-da): new draft strings: joinIntroProgramme, introCardDesc,
+# getCareerAdvice, getCareerAdviceDesc, externalSite, opensInNewTab, the intro* strings,
+# faqGetInvolvedAnswer and faqOnlyMoneyAnswer.
+[joinIntroProgramme]
+other = "Tilmeld dig Positive Impact Programme"
 
 [attendEvent]
 other = "Deltag i et Arrangement"
@@ -55,17 +58,51 @@ other = "Kom med på Slack"
 [joinSlackDesc]
 other = "Chat med det danske EA-fællesskab, stil spørgsmål, og følg med i hvad der sker."
 
+[introCardDesc]
+other = "Seks uger, en aften om ugen, i en lille gruppe. Gratis."
+
 [getCareerAdvice]
-other = "Få Karrierevejledning"
+other = "Få karriererådgivning"
 
 [getCareerAdviceDesc]
-other = "Book en gratis en-til-en snak om, hvordan du kan få større impact med din karriere."
+other = "Gratis en-til-en rådgivning fra 80,000 Hours, den førende karriereorganisation inden for effektiv altruisme."
+
+[externalSite]
+other = "Ekstern side"
+
+[opensInNewTab]
+other = "åbner i en ny fane"
 
 [startDonating]
 other = "Begynd at Donere Effektivt"
 
 [startDonatingDesc]
 other = "Giv hvor det betyder mest gennem vores partner, Giv Effektivt."
+
+# TODO(review-da): Positive Impact Programme strings below are a first draft.
+[dateLayout]
+other = "Monday 2. January 2006"
+
+[introInPersonTitle]
+other = "Fysisk i København eller Aarhus"
+
+[introInPersonFormat]
+other = "En aften om ugen i 6 uger, i grupper på op til 8 personer."
+
+[introNextStart]
+other = "Næste forløb starter {{ .Date }}."
+
+[introSignupBy]
+other = "Tilmeld dig senest {{ .Date }}."
+
+[introSignupInPerson]
+other = "Tilmeld dig næste forløb"
+
+[introNotScheduled]
+other = "Næste forløb er ikke fastlagt endnu."
+
+[introNotifyMe]
+other = "Giv mig besked, når tilmeldingen åbner"
 
 [whatIsEA]
 other = "Hvad er effektiv altruisme?"
@@ -100,8 +137,9 @@ other = "Effektiv altruisme er et forskningsfelt og fællesskab, der er dedikere
 [faqGetInvolved]
 other = "Hvordan kan jeg være med?"
 
+# TODO(review-da): reworded draft
 [faqGetInvolvedAnswer]
-other = "Der er mange måder at komme i gang på! Du kan deltage i et af vores arrangementer, tilmelde dig en introduktionslæsegruppe, booke en gratis karrieresnak, eller starte med at besøge <a href=\"https://giveffektivt.dk\">Giv Effektivt</a> for at lære om effektiv donation."
+other = "Der er mange måder at komme i gang på! Du kan komme til et af vores sociale arrangementer, tilmelde dig vores <a href=\"/da/introforloeb/\">Positive Impact Programme</a>, eller starte med at besøge <a href=\"https://giveffektivt.dk\">Giv Effektivt</a> for at lære om effektiv donation. Vil du have hjælp til din karriere, tilbyder <a href=\"https://80000hours.org/speak-with-us/\">80,000 Hours</a> gratis en-til-en rådgivning."
 
 [faqDonate]
 other = "Hvor bør jeg donere?"
@@ -112,8 +150,9 @@ other = "Vi anbefaler at donere gennem <a href=\"https://giveffektivt.dk\">Giv E
 [faqOnlyMoney]
 other = "Handler EA kun om at donere penge?"
 
+# TODO(review-da): reworded draft
 [faqOnlyMoneyAnswer]
-other = "Slet ikke! Selvom effektiv donation er en vigtig del, omfatter EA også karrierevalg, frivilligt arbejde, forskning og fællesskab. Mange oplever, at valget af karriere er en af de beslutninger med størst impact. Vores karrierevejledning kan hjælpe dig med at tænke dine muligheder igennem."
+other = "Slet ikke! Selvom effektiv donation er en vigtig del, omfatter EA også karrierevalg, frivilligt arbejde, forskning og fællesskab. Mange oplever, at valget af karriere er en af de beslutninger med størst impact. Vores <a href=\"/da/introforloeb/\">Positive Impact Programme</a> er et godt sted at begynde at tænke det igennem, og <a href=\"https://80000hours.org/speak-with-us/\">80,000 Hours</a> tilbyder gratis en-til-en karriererådgivning."
 
 [mediaCoverage]
 other = "Mediedækning"

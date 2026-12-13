@@ -805,6 +805,31 @@ h4 { font-size: 1.125rem; }
   grid-template-columns: repeat(4, 1fr);
   gap: 24px;
 }
+/* Five cards read better as 3 + 2 than 4 + 1. The tablet and phone
+   breakpoints further down still take over at narrower widths. */
+.pathway-grid--five { grid-template-columns: repeat(3, 1fr); }
+.pathway-external {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  opacity: 0.7;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ===== Intro programme: the two ways to join ===== */
+.intro-option {
+  margin: 1.5rem 0 2rem;
+}
+.intro-option h3 { margin-bottom: 0.5rem; }
+.intro-option .btn { margin-top: 0.25rem; }
 .pathway-card {
   background: #fff;
   border-radius: 12px;
@@ -938,9 +963,10 @@ h4 { font-size: 1.125rem; }
 }
 
 /* ===== Responsive (Mobile) ===== */
-/* Navigation switches to the burger earlier than the rest of the layout: the
-   full nav is already cramped by ~900px, where labels start wrapping. */
-@media (max-width: 940px) {
+/* Navigation switches to the burger earlier than the rest of the layout: with
+   "Positive Impact Programme" in the menu, the full nav starts wrapping below
+   ~1200px. */
+@media (max-width: 1200px) {
   .menu-toggle { display: flex; }
   .main-nav {
     display: none;
