@@ -11,7 +11,6 @@ Annual membership dues are **150 DKK**. As a member you can:
 - Choose your membership pathway and engagement level
 - Attend annual events including our summer retreat
 - Participate in projects and working groups
-- Get assistance with self-development and career planning
 - Volunteer for impactful projects
 - Provide strategic input and vote at our General Assembly
 

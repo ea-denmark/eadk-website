@@ -24,7 +24,7 @@ newsletter: false
     <h2>Our practical mission</h2>
     <ul>
       <li><strong>Fundraising for top charities.</strong> We are committed to raising funds for the world's most pressing challenges. Our sister organisation, Giv Effektivt, raises millions of DKK for the most evidence-backed, high-impact global health interventions.</li>
-      <li><strong>Channelling talent to important issues.</strong> Our ambition is to direct talent towards the world's most neglected issues, through our specialised programs, career courses, and one-on-one career guidance.</li>
+      <li><strong>Channelling talent to important issues.</strong> Our ambition is to direct talent towards the world's most neglected issues, through our <a href="/intro-programme/">Positive Impact Programme</a> and other programmes, and by pointing people to free career advice from <a href="https://80000hours.org/speak-with-us/">80,000 Hours</a>.</li>
       <li><strong>Shaping well thought-out policy.</strong> We advocate for policies that address the world's most critical problems: the safe development of AI, preventing future pandemics, optimising development aid, and the ethical concerns of factory farming.</li>
     </ul>
   </section>

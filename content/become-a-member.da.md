@@ -11,7 +11,6 @@ Det årlige kontingent er **150 DKK**. Som medlem kan du:
 
 - Deltage i arrangementer, herunder vores årlige sommerlejr
 - Deltage i projekter og arbejdsgrupper
-- Få hjælp til selvudvikling og karriereplanlægning
 - Være frivillig i projekter, der gør en reel og effektiv forskel
 - Stemme til vores generalforsamling
 

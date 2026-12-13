@@ -25,7 +25,7 @@ newsletter: false
     <h2>Vores praktiske mission</h2>
     <ul>
       <li><strong>Fundraising til de bedste velgørende organisationer.</strong> Vi indsamler midler til de problemer, hvor pengene rækker længst. Vores søsterorganisation, Giv Effektivt, samler millioner af kroner ind til de mest effektive indsatser inden for global sundhed.</li>
-      <li><strong>Formidling af talent til vigtige problemer.</strong> Vi hjælper dygtige mennesker derhen, hvor de gør mest gavn. Det gør vi gennem programmer, karrierekurser og individuel karrierevejledning.</li>
+      <li><strong>Formidling af talent til vigtige problemer.</strong> Vi hjælper dygtige mennesker derhen, hvor de gør mest gavn. Det gør vi gennem vores <a href="/da/introforloeb/">Positive Impact Programme</a> og andre programmer, og ved at henvise til gratis karriererådgivning fra <a href="https://80000hours.org/speak-with-us/">80,000 Hours</a>.<!-- TODO(review-da): reworded sentence --></li>
       <li><strong>Udformning af gennemtænkt politik.</strong> Vi arbejder for politik, der gør noget ved verdens mest kritiske problemer: sikker udvikling af AI, forebyggelse af fremtidige pandemier, mere effektiv udviklingsbistand og de etiske problemer ved industrielt landbrug.</li>
     </ul>
   </section>

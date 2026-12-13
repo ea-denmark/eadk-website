@@ -9,7 +9,7 @@ Tjek vores sociale medier for de seneste arrangementer, eller tilmeld dig vores 
 Vi afholder regelmæssigt:
 
 - **Diskussionsgrupper** om EA-emner
-- **Karriereworkshops** og vejledningssessioner
+- **Karriereworkshops**
 - **Sociale meetups** for EA-fællesskabet
 - **Læsegrupper** der dækker centrale EA-tekster
 - **Gæsteforelæsninger** fra forskere og praktikere

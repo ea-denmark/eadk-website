@@ -36,7 +36,7 @@ Radio4 om, hvordan man får mest muligt ud af det, man giver.
 
 {{< cards >}}
 {{< card tag="Kursus" title="Introkursus i effektiv altruisme" url="https://www.effectivealtruism.org/courses/introductory-program" >}}
-Et otte ugers forløb med læsning og samtale. Vi afholder det også som læsegruppe i Danmark.
+Et otte ugers forløb med læsning og samtale. Deltag online eller fysisk i København eller Aarhus gennem vores [Positive Impact Programme]({{< relref "intro-programme.md" >}}). <!-- TODO(review-da): reworded sentence -->
 {{< /card >}}
 {{< card tag="Håndbog" title="Håndbogen i effektiv altruisme" url="https://forum.effectivealtruism.org/handbook" >}}
 Samlingen af de tekster, feltet bygger på.
@@ -48,4 +48,4 @@ En kurateret serie, der introducerer de vigtigste idéer og uenigheder.
 
 ---
 
-Vil du være med? [Bliv medlem]({{< relref "become-a-member.md" >}}), [kom til et arrangement]({{< relref "events.md" >}}) eller [få gratis karrierevejledning]({{< relref "guidance.md" >}}).
+Vil du være med? [Bliv medlem]({{< relref "become-a-member.md" >}}), [kom til et arrangement]({{< relref "events.md" >}}) eller [tilmeld dig Positive Impact Programme]({{< relref "intro-programme.md" >}}). <!-- TODO(review-da): reworded link -->

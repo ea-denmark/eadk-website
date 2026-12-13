@@ -8,7 +8,7 @@ Check our social media channels for the latest events, or subscribe to our newsl
 We regularly host:
 
 - **Discussion groups** on EA topics
-- **Career workshops** and guidance sessions
+- **Career workshops**
 - **Social meetups** for the EA community
 - **Reading groups** covering key EA texts
 - **Guest lectures** from researchers and practitioners
