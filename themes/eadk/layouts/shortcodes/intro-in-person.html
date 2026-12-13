@@ -1,0 +1,48 @@
+{{- /*
+  The in-person block (Copenhagen and Aarhus) on the Positive Impact Programme page.
+  All values come from data/intro_programme.toml; all wording from i18n/*.toml.
+
+  - next_start_date set and not yet passed -> dates + "Sign up for the next round"
+  - next_start_date empty or passed          -> "not scheduled yet" + "Notify me"
+  - signup_form_url empty                    -> visible TODO(board) instead of a button
+*/ -}}
+{{- $d := site.Data.intro_programme -}}
+{{- $url := $d.signup_form_url | default "" -}}
+{{- $layout := i18n "dateLayout" -}}
+{{- $open := false -}}
+{{- $start := "" -}}
+{{- with $d.next_start_date -}}
+  {{- $t := time.AsTime . -}}
+  {{- /* A round stays "open" through the whole of its start day. */ -}}
+  {{- if ($t.AddDate 0 0 1).After now -}}
+    {{- $open = true -}}
+    {{- $start = time.Format $layout $t -}}
+  {{- end -}}
+{{- end -}}
+{{- $todoStyle := "border:2px dashed #b3261e;background:#fff4e5;color:#202022;padding:.75rem 1rem;margin:1rem 0;border-radius:8px;font-size:.95rem;line-height:1.45" -}}
+
+<div class="intro-option">
+  <h3>{{ i18n "introInPersonTitle" }}</h3>
+  {{- if $open }}
+  <p>{{ i18n "introInPersonFormat" }}</p>
+  <p>{{ i18n "introNextStart" (dict "Date" $start) }}
+    {{- with $d.signup_deadline }} {{ i18n "introSignupBy" (dict "Date" (time.Format $layout (time.AsTime .))) }}{{ end }}</p>
+  {{- if not $d.signup_deadline }}
+  <div class="todo-note" style="{{ $todoStyle | safeCSS }}"><strong>TODO(board):</strong> sign-up deadline (<code>signup_deadline</code> in <code>data/intro_programme.toml</code>).</div>
+  {{- end }}
+  {{- $label := i18n "introSignupInPerson" }}
+  {{- with $url }}
+  <p><a class="btn btn--primary" href="{{ . }}" target="_blank" rel="noopener">{{ $label }}</a></p>
+  {{- else }}
+  <div class="todo-note" style="{{ $todoStyle | safeCSS }}"><strong>TODO(board):</strong> sign-up form link for the “{{ $label }}” button (<code>signup_form_url</code> in <code>data/intro_programme.toml</code>).</div>
+  {{- end }}
+  {{- else }}
+  <p>{{ i18n "introNotScheduled" }}</p>
+  {{- $label := i18n "introNotifyMe" }}
+  {{- with $url }}
+  <p><a class="btn btn--primary" href="{{ . }}" target="_blank" rel="noopener">{{ $label }}</a></p>
+  {{- else }}
+  <div class="todo-note" style="{{ $todoStyle | safeCSS }}"><strong>TODO(board):</strong> sign-up form link for the “{{ $label }}” button (<code>signup_form_url</code> in <code>data/intro_programme.toml</code>).</div>
+  {{- end }}
+  {{- end }}
+</div>

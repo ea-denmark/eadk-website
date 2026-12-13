@@ -1,0 +1,18 @@
+# Positive Impact Programme settings: the one file to edit each semester.
+# Used by the Positive Impact Programme page (/intro-programme/, /da/introforloeb/) through the `intro-in-person` shortcode.
+#
+# Dates are written YYYY-MM-DD, in quotes.
+# If next_start_date is empty, or that date has passed, the page automatically
+# shows the "next round isn't scheduled yet, notify me" version instead.
+# Note: the site is only rebuilt when something is pushed to main, so a date
+# that passes between pushes switches the page on the next push.
+
+# The EA Denmark sign-up form (in-person rounds in Copenhagen and Aarhus + "notify me").
+# If emptied, the page shows a visible TODO box instead of a button.
+signup_form_url = "https://forms.gle/bqEAJnd1bL5UdhX89"
+
+# Start date of the next in-person round (Copenhagen and Aarhus).
+next_start_date = "2027-02-23"
+
+# Last day to sign up for that round.
+signup_deadline = "2027-02-14"

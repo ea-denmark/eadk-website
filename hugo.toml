@@ -19,6 +19,10 @@ defaultContentLanguageInSubdir = false
       weight = 1
       url = "/introduction/"
     [[languages.en.menu.main]]
+      name = "Positive Impact Programme"
+      weight = 2
+      url = "/intro-programme/"
+    [[languages.en.menu.main]]
       name = "Events"
       weight = 3
       url = "/events/"
@@ -48,6 +52,10 @@ defaultContentLanguageInSubdir = false
       name = "Hvad er EA?"
       weight = 1
       url = "/da/introduktion/"
+    [[languages.da.menu.main]]
+      name = "Positive Impact Programme"
+      weight = 2
+      url = "/da/introforloeb/"
     [[languages.da.menu.main]]
       name = "Arrangementer"
       weight = 3
