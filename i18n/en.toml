@@ -13,6 +13,15 @@ other = "Join Our Newsletter"
 [newsletterDesc]
 other = "We produce a monthly newsletter which updates followers on community news, events, and job listings."
 
+[newsletterSuccess]
+other = "Thank you! You are signed up for our newsletter."
+
+[newsletterError]
+other = "Something went wrong. Please check your connection and try again."
+
+[newsletterNoScript]
+other = "To sign up without JavaScript, email us at"
+
 [firstNamePlaceholder]
 other = "First Name"
 

@@ -416,6 +416,16 @@ h4 { font-size: 1.125rem; }
   font-family: var(--font-sans);
   font-size: 0.9375rem;
 }
+/* Decoy field for bots. Off-screen rather than display:none, which some bots skip. */
+.newsletter-form .newsletter-extra {
+  position: absolute;
+  left: -9999px;
+}
+.newsletter-form.is-done { display: none; }
+.newsletter-status { margin: 0; }
+.newsletter-form:not(.is-done) + .newsletter-status:not(:empty) { margin-top: 0.75rem; }
+.newsletter-section .newsletter-signup a { color: #fff; text-decoration: underline; }
+.newsletter-signup noscript p { margin-top: 0.75rem; }
 .newsletter-form input::placeholder { color: rgba(255,255,255,0.5); }
 .newsletter-form input:focus {
   outline: none;

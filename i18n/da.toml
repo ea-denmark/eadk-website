@@ -13,6 +13,16 @@ other = "Modtag vores nyhedsbrev"
 [newsletterDesc]
 other = "Vi udsender et månedligt nyhedsbrev med nyheder om fællesskabet, arrangementer og jobopslag."
 
+# TODO(review-da): newsletterSuccess, newsletterError and newsletterNoScript are first drafts.
+[newsletterSuccess]
+other = "Tak! Du er nu tilmeldt vores nyhedsbrev."
+
+[newsletterError]
+other = "Noget gik galt. Tjek din internetforbindelse, og prøv igen."
+
+[newsletterNoScript]
+other = "Vil du tilmelde dig uden JavaScript, så skriv til os på"
+
 [firstNamePlaceholder]
 other = "Fornavn"
 
