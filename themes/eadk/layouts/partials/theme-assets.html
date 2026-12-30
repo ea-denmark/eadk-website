@@ -47,7 +47,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap" rel="stylesheet">
 {{- end }}
 
-<link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+<link rel="stylesheet" href="{{ partial "asset-url.html" "css/style.css" }}">
 
 {{- /* Stylesheets, each preceded by its base if it declares one. */ -}}
 {{- $load := slice -}}
@@ -63,7 +63,7 @@
   {{- range $chain }}
     {{- if not (in $emitted .) }}
       {{- $emitted = $emitted | append . }}
-<link rel="stylesheet" href="{{ printf "css/theme-%s.css" . | relURL }}">
+<link rel="stylesheet" href="{{ partial "asset-url.html" (printf "css/theme-%s.css" .) }}">
     {{- end }}
   {{- end }}
 {{- end }}

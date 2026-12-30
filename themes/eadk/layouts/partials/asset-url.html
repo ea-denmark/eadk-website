@@ -1,0 +1,9 @@
+{{- /*
+  URL of a file in themes/eadk/static, with a short hash of its content added.
+  Browsers cache CSS and JS for 10 minutes; without the hash, visitors can get
+  a new page with the old stylesheet right after a deploy.
+
+  {{ partial "asset-url.html" "css/style.css" }}
+*/ -}}
+{{- $hash := readFile (printf "themes/eadk/static/%s" .) | md5 -}}
+{{- return printf "%s?v=%s" (relURL .) (substr $hash 0 8) -}}

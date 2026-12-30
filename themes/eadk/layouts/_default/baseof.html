@@ -23,6 +23,6 @@
   {{ partial "footer.html" . }}
   {{ partial "theme-picker.html" . }}
 
-  <script src="{{ "js/main.js" | relURL }}"></script>
+  <script src="{{ partial "asset-url.html" "js/main.js" }}"></script>
 </body>
 </html>
