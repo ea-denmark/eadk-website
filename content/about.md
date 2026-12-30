@@ -8,7 +8,7 @@ newsletter: false
 
 <div class="about">
 
-  <p class="about__lead">Effective Altruism Denmark is a member-governed association run by dedicated volunteers. Everyone aims to make a positive impact, but lots of ways of doing good are ineffective. Our core goal is to answer the question: <strong>How can we use our time and money to help others the most?</strong></p>
+  <p class="about__lead">Effective Altruism Denmark is a <a href="/become-a-member/">member-governed</a> association run by dedicated volunteers. Everyone aims to make a positive impact, but lots of ways of doing good are ineffective. Our core goal is to answer the question: <strong>How can we use our time and money to help others the most?</strong></p>
 
   <div class="about__figures">
     <div class="figure-item"><span class="figure-number">11M+</span><span class="figure-label">DKK raised for effective global health charities</span></div>

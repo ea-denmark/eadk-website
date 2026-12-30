@@ -35,6 +35,10 @@ defaultContentLanguageInSubdir = false
       weight = 5
       url = "/about/"
     [[languages.en.menu.main]]
+      name = "Become a member"
+      weight = 6
+      url = "/become-a-member/"
+    [[languages.en.menu.main]]
       name = "Donate"
       weight = 7
       url = "https://giveffektivt.dk"
@@ -68,6 +72,10 @@ defaultContentLanguageInSubdir = false
       name = "Om Os"
       weight = 5
       url = "/da/om-os/"
+    [[languages.da.menu.main]]
+      name = "Bliv medlem"
+      weight = 6
+      url = "/da/bliv-medlem/"
     [[languages.da.menu.main]]
       name = "Donér"
       weight = 7

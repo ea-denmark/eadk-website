@@ -58,6 +58,12 @@ other = "Attend an Event"
 [attendEventDesc]
 other = "Meet like-minded people at socials, talks, and workshops across Denmark."
 
+[becomeMember]
+other = "Become a member"
+
+[becomeMemberDesc]
+other = "Vote at our General Assembly, come to the summer retreat and help shape what we do."
+
 [joinSlack]
 other = "Join the Slack"
 
@@ -143,7 +149,7 @@ other = "Effective altruism is a research field and community dedicated to findi
 other = "How can I get involved?"
 
 [faqGetInvolvedAnswer]
-other = "There are many ways to get started! You could come to one of our socials, join our <a href=\"/intro-programme/\">Positive Impact Programme</a>, or start by visiting <a href=\"https://giveffektivt.dk\">Giv Effektivt</a> to learn about high-impact giving. If you want help with your career, <a href=\"https://80000hours.org/speak-with-us/\">80,000 Hours</a> offers free one-on-one advice. We welcome people at every stage of their EA journey."
+other = "There are many ways to get started! You could <a href=\"/become-a-member/\">become a member</a>, come to one of our socials, join our <a href=\"/intro-programme/\">Positive Impact Programme</a>, or start by visiting <a href=\"https://giveffektivt.dk\">Giv Effektivt</a> to learn about high-impact giving. If you want help with your career, <a href=\"https://80000hours.org/speak-with-us/\">80,000 Hours</a> offers free one-on-one advice. We welcome people at every stage of their EA journey."
 
 [faqDonate]
 other = "Where should I donate?"

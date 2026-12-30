@@ -9,7 +9,7 @@ newsletter: false
 
 <div class="about">
 
-  <p class="about__lead">Effektiv Altruisme Danmark er en medlemsstyret forening, der drives af engagerede frivillige. Alle sigter mod at gøre en positiv forskel, men mange måder at gøre godt på er ineffektive. Vores kernemål er at besvare spørgsmålet: <strong>Hvordan kan vi bruge vores tid og penge til at hjælpe andre mest?</strong></p>
+  <p class="about__lead">Effektiv Altruisme Danmark er en <a href="/da/bliv-medlem/">medlemsstyret</a> forening, der drives af engagerede frivillige. Alle sigter mod at gøre en positiv forskel, men mange måder at gøre godt på er ineffektive. Vores kernemål er at besvare spørgsmålet: <strong>Hvordan kan vi bruge vores tid og penge til at hjælpe andre mest?</strong></p>
 
   <div class="about__figures">
     <div class="figure-item"><span class="figure-number">11M+</span><span class="figure-label">kroner indsamlet til effektive globale sundhedsorganisationer</span></div>

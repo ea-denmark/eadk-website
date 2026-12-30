@@ -815,9 +815,9 @@ h4 { font-size: 1.125rem; }
   grid-template-columns: repeat(4, 1fr);
   gap: 24px;
 }
-/* Five cards read better as 3 + 2 than 4 + 1. The tablet and phone
+/* Six cards in two rows of three. The tablet and phone
    breakpoints further down still take over at narrower widths. */
-.pathway-grid--five { grid-template-columns: repeat(3, 1fr); }
+.pathway-grid--three { grid-template-columns: repeat(3, 1fr); }
 .pathway-external {
   margin-top: auto;
   padding-top: 0.75rem;
@@ -966,6 +966,24 @@ h4 { font-size: 1.125rem; }
 .faq-answer p + p { margin-top: 0.75rem; }
 .faq-answer a { color: var(--color-primary); text-decoration: underline; text-underline-offset: 2px; }
 .faq-answer a:hover { color: var(--color-primary-dark); }
+
+/* ===== Membership page: prices and benefits beside the sign-up form ===== */
+.membership {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 440px);
+  gap: 2.5rem 4rem;
+  align-items: start;
+}
+.membership__info > h2:first-of-type,
+.membership__form > h2 { margin-top: 0; }
+.membership__form dbox-widget { display: block; margin-bottom: 1rem; }
+.membership__form { scroll-margin-top: calc(var(--header-height) + 1rem); }
+/* Only needed where the form sits below the text. */
+.membership__jump { display: none; }
+@media (max-width: 900px) {
+  .membership { grid-template-columns: minmax(0, 1fr); }
+  .membership__jump { display: block; margin-bottom: 2rem; }
+}
 
 /* ===== Responsive (Tablet) ===== */
 @media (max-width: 1024px) {

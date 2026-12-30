@@ -62,6 +62,13 @@ other = "Deltag i et Arrangement"
 [attendEventDesc]
 other = "Mød ligesindede til sociale arrangementer, foredrag og workshops i hele Danmark."
 
+# TODO(review-da): becomeMember and becomeMemberDesc are first drafts.
+[becomeMember]
+other = "Bliv medlem"
+
+[becomeMemberDesc]
+other = "Stem til vores generalforsamling, tag med på sommerlejr, og vær med til at forme det, vi laver."
+
 [joinSlack]
 other = "Kom med på Slack"
 
@@ -149,7 +156,7 @@ other = "Hvordan kan jeg være med?"
 
 # TODO(review-da): reworded draft
 [faqGetInvolvedAnswer]
-other = "Der er mange måder at komme i gang på! Du kan komme til et af vores sociale arrangementer, tilmelde dig vores <a href=\"/da/introforloeb/\">Positive Impact Programme</a>, eller starte med at besøge <a href=\"https://giveffektivt.dk\">Giv Effektivt</a> for at lære om effektiv donation. Vil du have hjælp til din karriere, tilbyder <a href=\"https://80000hours.org/speak-with-us/\">80,000 Hours</a> gratis en-til-en rådgivning."
+other = "Der er mange måder at komme i gang på! Du kan <a href=\"/da/bliv-medlem/\">blive medlem</a>, komme til et af vores sociale arrangementer, tilmelde dig vores <a href=\"/da/introforloeb/\">Positive Impact Programme</a>, eller starte med at besøge <a href=\"https://giveffektivt.dk\">Giv Effektivt</a> for at lære om effektiv donation. Vil du have hjælp til din karriere, tilbyder <a href=\"https://80000hours.org/speak-with-us/\">80,000 Hours</a> gratis en-til-en rådgivning."
 
 [faqDonate]
 other = "Hvor bør jeg donere?"
